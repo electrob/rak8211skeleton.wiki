@@ -8,3 +8,16 @@ The APIs interface should be as simple as possible, having as close resemblance 
 
 Any updates and changes to the design will also be updated here.
 
+Design for the APIs:
+
+---------------------------------------------
+||  HTTP Library ( Arduino type Functions) ||
+||                                         ||
+---------------------------------------------
+               
+-----------------------------------------------------                     -----------------
+|| AT Command APIs (For connecting to TCP/UDP)     ||  <- Response  <-    ||  GSM MODULE ||
+||Generally Radio specific (Arduino type interface)||  -> AT Command ->   ||             ||
+-----------------------------------------------------                     -----------------
+           
+
