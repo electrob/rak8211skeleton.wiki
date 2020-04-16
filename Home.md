@@ -10,8 +10,9 @@ Any updates and changes to the design will also be updated here.
 
 Design is shown in the image:
 
-![](https://ibb.co/9rg5CyX)
-
+-> HTTP Library (Arduino type)
+-> AT commands library (Arduino type) (For UDP/TCP Connections)
+-> RADIO Module (GSM/GPS)
 
            
 
